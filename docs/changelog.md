@@ -5,13 +5,14 @@
 First release.
 
 - Four variations: Track, Trail, Velo, Flow.
-- Homepage with hero and side panel, flash sale countdown, trust bar, sport links,
-  featured products, new arrivals, brand strip, blog and shop-the-look grid.
-- 40 Page Builder regions, eight of them global.
+- Homepage with a carousel hero and side panel, flash sale countdown (one-off or
+  repeating), trust bar, sport links, featured products, new arrivals, best
+  sellers, brand strip, blog, shop-the-look grid and newsletter.
+- 48 Page Builder regions, 12 of them global.
 - Product cards with sale, sold-out, low-stock, pre-order and custom labels,
   colour dots and a feature line from custom fields.
-- Mega menu, quick view, cart drawer with free-shipping bar, grid and list view,
-  product comparison, faceted search.
+- Mega menu, quick search, quick view, cart drawer, a free-shipping bar on the
+  cart page, grid and list view, product comparison, faceted search.
 - Dark and light mode.
 - Built on Cornerstone 6.21.0.
 
