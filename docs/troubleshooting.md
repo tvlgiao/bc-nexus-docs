@@ -1,17 +1,23 @@
 # Troubleshooting
 
 **The homepage hero is missing.**
-Either *Show Hero* is off (Theme Styles › Homepage), or the carousel has no
-slides and the fallback heading is empty. Add a slide in **Storefront › Home
-page carousel** or fill in the fallback fields.
+Either *Show hero* is off (Theme Styles › Homepage › *Hero*), or the hero has
+no slides to show and the fallback heading is empty. The hero has no slides
+when the carousel is empty or *Show carousel slides in the hero* is off. Add a
+slide in **Storefront › Home page carousel**, switch the carousel setting on, or
+fill in the fallback fields.
 
 **The panel beside the hero is missing.**
 Its Page Builder region (`home_hero_stats`, `home_hero_quote` or
 `home_hero_gallery`) is empty, which hides the panel. Add a widget, or set
 *Hero side panel* to *Product*.
 
-**The flash sale strip disappeared.**
-The deadline has passed, or *Flash sale deadline* is empty.
+**The flash sale strip is missing, or shows no countdown.**
+Check Theme Styles › Homepage › *Homepage sections*: *Show flash sale* must be
+on, and *Flash sale deadline* must hold a date, which is empty when you apply
+the theme. Once the deadline has passed the countdown disappears, unless
+*Restart the countdown every (days)* is set. Set a new deadline, or pick a
+repeat interval for a sale that runs on a cycle.
 
 **Category pages show no filters.**
 Product Filtering is not on your plan, or no filters are enabled in
