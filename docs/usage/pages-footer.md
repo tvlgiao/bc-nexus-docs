@@ -33,9 +33,10 @@ and product count. Write a one-line description for each category in
 ## Contact page
 
 Theme Styles › **Contact page** holds your support email, phone and opening
-hours. All three are empty when you apply the theme; each shows beside the
-contact form once you fill it in, and the hours show under the phone. The email
-and phone also show in the footer. The `contact_below_form` region under the
+hours. All three are empty when you apply the theme. The email and phone each
+show beside the contact form once you fill them in, and the hours show under
+the phone, so they need a phone number. The email and phone also show in the
+footer. The `contact_below_form` region under the
 form suits an FAQ.
 
 ## Footer
