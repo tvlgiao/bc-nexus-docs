@@ -34,8 +34,10 @@ build up; there is nothing to switch on.
 
 | Setting (Theme Styles › Products) | Effect |
 |---|---|
-| Grid Columns | Products per row on category pages: 3 or 4 |
-| Show Brand Name | Brand name above the product name |
+| Product grid › Grid columns | Products per row on category pages: 3 or 4 |
+| Product card › Show brand name | Brand name above the product name |
+| Product card › Show compare button | The compare button on every card, homepage cards included |
+| Product card › Show Quick view button | The quick view button on every card |
 
 Shoppers can switch between grid and list view on category, brand and search
 pages; the choice is remembered on their device.
@@ -47,7 +49,7 @@ theme you use:
 |---|---|
 | Star ratings and reviews | **Settings › Display › Product ratings / reviews** |
 | Wishlist | **Settings › Display › Wishlist** |
-| Compare checkbox | **Settings › Display › Product comparisons** |
+| Compare button on category, brand and search cards | **Settings › Display › Product comparisons**, together with *Show compare button* above |
 | Add to cart on cards | **Settings › Display › Show "Add to Cart" buttons** |
 
 ## Product page

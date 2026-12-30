@@ -25,7 +25,7 @@ and product count. Write a one-line description for each category in
 
 ## Blog
 
-- **Blog page › Blog Posts Per Page** sets 6, 9 or 12 posts per page.
+- **Blog page › Posts per page** sets 6, 9 or 12 posts per page.
 - Tags on your posts become filter chips above the list.
 - Two Page Builder regions let you add content: `blog_below_content` under the
   post list and `blog_post_below_content` under each post.
@@ -33,8 +33,10 @@ and product count. Write a one-line description for each category in
 ## Contact page
 
 Theme Styles › **Contact page** holds your support email, phone and opening
-hours. They show beside the contact form and in the footer. The
-`contact_below_form` region under the form suits an FAQ.
+hours. All three are empty when you apply the theme; each shows beside the
+contact form once you fill it in, and the hours show under the phone. The email
+and phone also show in the footer. The `contact_below_form` region under the
+form suits an FAQ.
 
 ## Footer
 
@@ -42,8 +44,9 @@ hours. They show beside the contact form and in the footer. The
   `footer_column_3--global`. Place a widget once and it shows on every page.
 - `footer_brand--global` holds the short text under your logo, and
   `footer_bottom--global` the strip at the very bottom.
-- Your email, phone and the address from **Settings › Store profile** appear with
-  icons under the logo.
+- Under the logo, with icons: the support email and phone from Theme Styles ›
+  **Contact page**, and the store address from **Settings › Store profile**.
+  Each one shows only when it is filled in.
 - Social icons come from **Storefront › Social media links**. Facebook, X,
   Instagram, YouTube, Pinterest, LinkedIn and TikTok get their own icon.
 - The copyright line uses the current year and your store name.

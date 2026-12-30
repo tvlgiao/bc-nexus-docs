@@ -31,5 +31,6 @@ still works and simply leaves them out:
 - Add your social profiles in **Storefront › Social media links**. The footer
   shows an icon for each network you drag into *Live on your storefront*.
 - Set your support email, phone and hours in Theme Styles › **Contact page**.
-  They appear on the contact page and in the footer.
+  They ship empty, so nothing shows until you fill them in. The email and phone
+  appear on the contact page and in the footer, the hours on the contact page.
 - Continue with [Choose a variation](choose-variation.md).
