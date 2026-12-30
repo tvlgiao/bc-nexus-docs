@@ -10,79 +10,61 @@ Colour values are hex codes; in Theme Styles each one opens a colour picker.
 
 | Section | Setting | Default | Other variations |
 |---|---|---|---|
-| Background and lines | Banner background | `#C8102E` | Trail: `#B4531C`, Velo: `#0C6BD6`, Flow: `#2F7D5B` |
-|  | Page background | `#080808` |  |
-|  | Common dark background | `#e5e5e5` |  |
-|  | Modal overlay background | `#000000` |  |
-|  | Alert popup box background | `#1A1A1A` |  |
-|  | Alert popup text color | `#EDEDEE` |  |
-|  | Horizontal line | `#2A2A2A` |  |
+| Pop-ups, messages and lines | Pop-up window overlay | `#000000` |  |
+|  | Message box text color | `#EDEDEE` |  |
+|  | Divider lines and table borders | `#2A2A2A` |  |
 | Body text and links | Body text font family | Inter (default) |  |
 |  | Body text font size | 15px |  |
-|  | Body text color | `#B0B0B0` |  |
-|  | Body text hover color | `#EDEDEE` |  |
+|  | Content text color (web pages, blog, account) | `#B0B0B0` |  |
 |  | Secondary text color | `#8A8A8A` |  |
 |  | Secondary text hover color | `#B0B0B0` |  |
 |  | Link color | `#E0E0E0` |  |
-|  | Link hover color | `#C8102E` |  |
-|  | Link active color | `#C8102E` |  |
 | Headings | Heading font family | Archivo (default) |  |
-|  | Heading 1 | 48px |  |
-|  | Heading 2 | 36px |  |
-|  | Heading 3 | 28px |  |
-|  | Heading 4 | 22px |  |
-|  | Heading 5 | 18px |  |
-|  | Heading 6 | 15px |  |
-|  | Heading text color | `#EDEDEE` |  |
 | Loading indicators | Spinner light half | `#2A2A2A` |  |
 |  | Spinner dark half | `#8A8A8A` |  |
-|  | Modal loading background | `#080808` |  |
-|  | Product thumbnail loading background | `#ffffff` |  |
-| Image Loading | Lazyloading Mode | Lazyload with LQIP |  |
-| Pages | Hide breadcrumbs | Off |  |
+|  | Loading overlay background | `#080808` |  |
+| Image loading | Image loading mode | Lazyload with LQIP |  |
+| Pages | Show breadcrumbs | On |  |
 |  | Hide page heading | Off |  |
 |  | Hide blog page heading | Off |  |
 |  | Hide contact us page heading | Off |  |
-| Products | Display style | Show products in a grid |  |
-| Blog | Size of images | Optimized for theme |  |
+| Blog | Blog image size | Optimized for theme |  |
 | Pricing | Show price ranges for products with variants. If disabled it will show the product price | On |  |
-| Form Input fields | Label text color | `#B0B0B0` |  |
-|  | Field text color | `#EDEDEE` |  |
-|  | Field background | `#1A1A1A` |  |
-|  | Field background disabled | `#141414` |  |
-|  | Field border | `#2A2A2A` |  |
-|  | Field border active | `#00E5FF` |  |
+| Form fields | Label text (dark mode) | `#B0B0B0` | Velo: `#A8B5C8`, Flow: `#BDB0A0` |
+|  | Field text (dark mode) | `#EDEDEE` | Velo: `#E6EEF8`, Flow: `#F2ECE4` |
+|  | Field background (dark mode) | `#1A1A1A` | Velo: `#162234`, Flow: `#2A2520` |
+|  | Field border (dark mode) | `#707070` | Velo: `#727D89`, Flow: `#817D78` |
+|  | Field border while typing (dark mode) | `#00E5FF` |  |
+|  | Disabled field background | `#141414` |  |
+|  | Dropdown field background (dark mode) | `#1A1A1A` | Velo: `#162234`, Flow: `#2A2520` |
+|  | Dropdown field arrow | `#8A8A8A` |  |
+|  | Checkbox and radio button background (dark mode) | `#0E0E0E` | Velo: `#0A121F`, Flow: `#1A1714` |
+|  | Checkbox and radio button border (dark mode) | `#9E9E9E` | Velo: `#8898AC`, Flow: `#A49889` |
 
 ## Header and footer
 
 | Section | Setting | Default | Other variations |
 |---|---|---|---|
-| Top Bar | Top bar message | `Free shipping on qualifying orders` |  |
+| Top bar | Top bar message (empty hides it) | *(empty)* |  |
 |  | Top bar link text | `Shop new arrivals` |  |
 |  | Top bar link URL | *(empty)* |  |
-| Header | Header background | `#080808` |  |
+| Header | Header background (dark mode) | `#080808` | Velo: `#030913`, Flow: `#12100E` |
+|  | Menu links (dark mode) | `#9E9E9E` | Velo: `#8898AC`, Flow: `#A49889` |
+|  | Menu links on hover (dark mode) | `#EDEDEE` | Velo: `#E6EEF8`, Flow: `#F2ECE4` |
+|  | Menu panel background (dark mode) | `#141414` | Velo: `#0F1929`, Flow: `#211D19` |
+|  | Menu panel border (dark mode) | `#2A2A2A` | Velo: `#233447`, Flow: `#3A342C` |
+|  | Search, account and cart icons (dark mode) | `#9E9E9E` | Velo: `#8898AC`, Flow: `#A49889` |
+|  | Search, account and cart icons on hover (dark mode) | `#EDEDEE` | Velo: `#E6EEF8`, Flow: `#F2ECE4` |
+|  | Cart item count background | `#C8102E` | Trail: `#B4531C`, Velo: `#0C6BD6`, Flow: `#2F7D5B` |
 | Logo | Logo position | Left |  |
 |  | Logo image size | Optimized for theme |  |
-|  | Logo font size | 26px |  |
-|  | Logo text color | `#EDEDEE` |  |
-| Utility navigation | Show storefront selector | Off |  |
-|  | Text color | `#8A8A8A` |  |
-|  | Text hover color | `#EDEDEE` |  |
-|  | Cart dropdown background | `#141414` |  |
-|  | Cart dropdown border | `#2A2A2A` |  |
-|  | Cart counter background | `#C8102E` |  |
-| Main navigation | Hide links to web pages | Off |  |
-|  | Text color | `#8A8A8A` |  |
-|  | Text hover color | `#EDEDEE` |  |
-|  | Dropdown menu background | `#141414` |  |
-|  | Dropdown menu border | `#2A2A2A` |  |
-|  | Quick search background | `#141414` |  |
-| Social media icons | Show social media icons | Off |  |
-|  | Footer Placement | None |  |
-| Footer | Footer background | `#0E0E0E` |  |
-| Display settings | Show "Powered by BigCommerce" | On |  |
-|  | Show brands in footer | On |  |
-|  | Show "&copy;", current year and store name | On |  |
+|  | Logo text size | 26px |  |
+|  | Logo text color (dark mode) | `#EDEDEE` | Velo: `#E6EEF8`, Flow: `#F2ECE4` |
+| Footer | Footer background (dark mode) | `#0E0E0E` | Velo: `#0A121F`, Flow: `#1A1714` |
+|  | Social media icons (dark mode) | `#9E9E9E` | Velo: `#8898AC`, Flow: `#A49889` |
+|  | Social media icons on hover (dark mode) | `#EDEDEE` | Velo: `#E6EEF8`, Flow: `#F2ECE4` |
+|  | Show "Powered by BigCommerce" | On |  |
+|  | Show ©, current year and store name | On |  |
 | Payment icons | Show American Express | On |  |
 |  | Show Discover | Off |  |
 |  | Show Mastercard | On |  |
@@ -96,43 +78,32 @@ Colour values are hex codes; in Theme Styles each one opens a colour picker.
 
 | Section | Setting | Default | Other variations |
 |---|---|---|---|
-| Hero Section | Show Hero | On |  |
+| Hero | Show hero | On |  |
+|  | Show carousel slides in the hero | On |  |
 |  | Hero side panel | Stats (Page Builder) | Trail: Quote (Page Builder), Velo: First featured product, Flow: Gallery (Page Builder) |
-|  | Small line above the hero heading | `Season 2026 Collection` |  |
-|  | Second hero button label | `Shop the sale` |  |
-|  | Second hero button link | `/sale/` |  |
+|  | Small line above the hero heading (empty hides it) | `New season` |  |
+|  | Second hero button label (empty hides it) | *(empty)* |  |
+|  | Second hero button link | *(empty)* |  |
 |  | Hero heading (used when the carousel is empty) | `Built for the ones who keep going` |  |
 |  | Hero description (used when the carousel is empty) | `Performance gear for training, trail …` |  |
 |  | Hero button label (used when the carousel is empty) | *(empty)* |  |
 |  | Hero button link (used when the carousel is empty) | *(empty)* |  |
-| Homepage Sections | Show Flash Sale | On | Trail: Off, Flow: Off |
-|  | Flash sale deadline (ISO 8601, empty hides the block) | `2026-12-31T23:59:59` |  |
-|  | Free shipping threshold | `150` |  |
-|  | Show Featured Products | On |  |
-|  | Show New Arrivals | On |  |
+|  | Hero heading color | `#FFFFFF` |  |
+|  | Hero description color | `#D9D9D9` | Trail: `#F2F2F2`, Velo: `#F2F2F2`, Flow: `#F2F2F2` |
+| Homepage sections | Show flash sale | On | Trail: Off, Flow: Off |
+|  | Flash sale deadline (ISO 8601, empty hides the block) | *(empty)* |  |
+|  | Restart the countdown every (days) | Off |  |
+|  | Show featured products | On |  |
 |  | Featured products: small line above the heading | `Trending now` |  |
-|  | Featured products: heading (empty = Featured products) | `Best sellers` |  |
-|  | Featured products: View all link | `/shop-by-category/` |  |
+|  | Featured products: heading (empty = Featured products) | *(empty)* |  |
+|  | Featured products: View all link (empty hides it) | *(empty)* |  |
+|  | Show new arrivals | On |  |
 |  | New arrivals: small line above the heading | `Just dropped` |  |
 |  | New arrivals: heading (empty = New arrivals) | `New arrivals` |  |
-|  | New arrivals: View all link | `/equipment/` |  |
-|  | Show Brands | On | Flow: Off |
-|  | Show Newsletter | On |  |
-|  | Show Trust Bar | On | Velo: Off |
-| Carousel | Show carousel | On |  |
-|  | Allow image to stretch on large screens | Off |  |
-|  | Content background | `#0E0E0E` |  |
-|  | Header text | `#EDEDEE` |  |
-|  | Description text | `#B0B0B0` |  |
-|  | Indicator | `#363636` |  |
-|  | Indicator active | `#C8102E` |  |
-|  | Indicator background | `#1A1A1A` |  |
-|  | Arrow | `#8A8A8A` |  |
-|  | Arrow background | `#141414` |  |
-|  | Arrow border | `#2A2A2A` |  |
-|  | Play/Pause button text | `#8A8A8A` |  |
-|  | Play/Pause button background | `#141414` |  |
-|  | Play/Pause button border | `#2A2A2A` |  |
+|  | New arrivals: View all link (empty hides it) | *(empty)* |  |
+|  | Show brands | On | Flow: Off |
+|  | Show newsletter | On |  |
+|  | Show trust bar | On | Velo: Off |
 | Products | Number of featured products | 4 |  |
 |  | Number of most popular products | 4 |  |
 |  | Number of new products | 4 |  |
@@ -141,48 +112,37 @@ Colour values are hex codes; in Theme Styles each one opens a colour picker.
 
 | Section | Setting | Default | Other variations |
 |---|---|---|---|
-| Product Grid | Grid Columns | 4 (Default) |  |
-| Product Card | Show Brand Name | On |  |
-| Product sale badges | Show product sale badges | None |  |
-|  | Product sale badge label | *(empty)* |  |
-|  | Product price label (sale) | *(empty)* |  |
+| Product grid | Grid columns | 4 (Default) |  |
+| Product card | Show brand name | On |  |
+|  | Show compare button | On |  |
+|  | Show Quick view button | On |  |
+|  | Product name (dark mode) | `#EDEDEE` | Velo: `#E6EEF8`, Flow: `#F2ECE4` |
+|  | Product name on hover (dark mode) | `#F3687F` | Trail: `#DE7439`, Velo: `#56A1F6`, Flow: `#41B484` |
+| Product badges | Sale badge text (empty = Sale) | *(empty)* |  |
+|  | Sale badge background | `#C8102E` | Trail: `#B4531C`, Velo: `#0C6BD6`, Flow: `#2F7D5B` |
+|  | Sale badge text color | `#FFFFFF` |  |
+|  | Sold-out badge text (empty = Sold out) | *(empty)* |  |
+|  | Sold-out badge background | `#0A0A0A` |  |
+|  | Sold-out badge text color | `#FFFFFF` |  |
+| Price labels | Product price label (sale) | *(empty)* |  |
 |  | Product price label (before sale) | *(empty)* |  |
 |  | Product price label (retail) | *(empty)* |  |
 |  | Product price label | *(empty)* |  |
-|  | Badge text color | `#FFFFFF` |  |
-|  | Badge color | `#C8102E` |  |
-|  | Badge hover color | `#DA1E37` |  |
-|  | Show product sold-out badges | None |  |
-|  | Product sold out badge label | *(empty)* |  |
-|  | Badge text color | `#8A8A8A` |  |
-|  | Badge color | `#2A2A2A` |  |
-|  | Badge hover color | `#363636` |  |
-| Featured Promotions | Show featured promotions | On |  |
-|  | Featured promotion background color | `#1F0F11` |  |
+| Featured promotions | Show featured promotions | On |  |
+|  | Featured promotion background color | `#1F0F11` | Trail: `#1F150F`, Velo: `#0E1722`, Flow: `#111916` |
 |  | Featured promotion text color | `#EDEDEE` |  |
-| Display settings | Show quickview button on product cards | On |  |
-|  | Show product description tabs | On |  |
-|  | Product custom fields in tabs | Off |  |
-|  | Product custom fields tab label | *(empty)* |  |
-|  | Show product weight | On |  |
+| Product page | Show product weight | On |  |
 |  | Show product dimensions | Off |  |
 |  | Show product swatch names | On |  |
-|  | Show "Shop by Price" in filters | On |  |
 |  | Show product reviews | On |  |
 |  | Number of product reviews | 9 |  |
-|  | Wishlist dropdown background | `#141414` |  |
+| Filters | Show "Shop by Price" in filters | On |  |
 | Number of products displayed | Category page | 12 |  |
 |  | Brand page | 12 |  |
 |  | Search result page | 12 |  |
 |  | Product page (related products) | 10 |  |
 |  | Product page (customers also viewed products) | 10 |  |
-| Product cards | Product header text color | `#E0E0E0` |  |
-|  | Product header text hover color | `#EDEDEE` |  |
-|  | Button text color | `#EDEDEE` |  |
-|  | Button background | `#1A1A1A` |  |
-| Product cards (quick search) | Background color | `#141414` |  |
-|  | Border color | `#2A2A2A` |  |
-|  | Text hover color | `#EDEDEE` |  |
+| Cart | Free shipping threshold (empty hides the cart progress bar) | *(empty)* |  |
 | Image sizes | Main product images | Optimized for theme |  |
 |  | Thumbnail image in product page | Optimized for theme |  |
 |  | Thumbnail image in cart and other pages | Optimized for theme |  |
@@ -198,28 +158,20 @@ Colour values are hex codes; in Theme Styles each one opens a colour picker.
 | Primary action button | Button text color | `#FFFFFF` |  |
 |  | Button text hover color | `#FFFFFF` |  |
 |  | Button text active color | `#FFFFFF` |  |
-|  | Button background | `#C8102E` |  |
-|  | Button background hover | `#DA1E37` |  |
-|  | Button background active | `#A00D25` |  |
-| Secondary action button | Button text color | `#EDEDEE` |  |
-|  | Button text hover color | `#EDEDEE` |  |
-|  | Button text active color | `#EDEDEE` |  |
-|  | Button border | `#2A2A2A` |  |
-|  | Button border hover | `#363636` |  |
-|  | Button border active | `#363636` |  |
-| Tertiary action button | Button background | `#1A1A1A` |  |
-|  | Button arrow icon | `#8A8A8A` |  |
-| Disabled button | Button text color | `#3D3D3D` |  |
-|  | Button background | `#1A1A1A` |  |
-|  | Button border | `#2A2A2A` |  |
-| Icons | Social media icon | `#8A8A8A` |  |
-|  | Social media icon hover | `#EDEDEE` |  |
-|  | Star review icon (full) | `#FFAB00` |  |
+|  | Button background | `#C8102E` | Trail: `#B4531C`, Velo: `#0C6BD6`, Flow: `#2F7D5B` |
+|  | Button background hover | `#DA1E37` | Trail: `#9A4718`, Velo: `#0A5DB9`, Flow: `#27674B` |
+|  | Button background active | `#A00D25` | Trail: `#7F3B14`, Velo: `#094E9C`, Flow: `#1E513B` |
+| Secondary action button (dark mode) | Button text color | `#E0E0E0` | Velo: `#D4DEEB`, Flow: `#E6DED2` |
+|  | Button text hover color | `#EDEDEE` | Velo: `#E6EEF8`, Flow: `#F2ECE4` |
+|  | Button text active color | `#EDEDEE` | Velo: `#E6EEF8`, Flow: `#F2ECE4` |
+|  | Button border | `#363636` | Velo: `#324660`, Flow: `#4A4238` |
+|  | Button border hover | `#9E9E9E` | Velo: `#8898AC`, Flow: `#A49889` |
+|  | Button border active | `#9E9E9E` | Velo: `#8898AC`, Flow: `#A49889` |
+| Carousel arrows | Arrow | `#8A8A8A` |  |
+|  | Arrow background | `#141414` |  |
+|  | Arrow border | `#2A2A2A` |  |
+| Rating stars | Star review icon (full) | `#FFAB00` |  |
 |  | Star review icon (empty) | `#5C5C5C` |  |
-|  | Increase/decrease button icon | `#8A8A8A` |  |
-| Checkboxes and radio buttons | Checkbox and radio icon | `#EDEDEE` |  |
-|  | Button background | `#1A1A1A` |  |
-|  | Button border | `#2A2A2A` |  |
 
 ## Checkout page
 
@@ -235,41 +187,41 @@ Colour values are hex codes; in Theme Styles each one opens a colour picker.
 |  | 250 x 100px recommended | *(empty)* |  |
 |  | optimizedCheckout-logo-size | Optimized for theme |  |
 |  | Logo position | Left |  |
-| Discount banner | Banner background | `#FDE8E9` |  |
+| Discount banner | Banner background | `#FDE8E9` | Trail: `#F8EEE8`, Velo: `#E7F0FB`, Flow: `#EAF2EF` |
 |  | Banner text color | `#111111` |  |
-|  | Banner icon | `#C8102E` |  |
+|  | Banner icon | `#C8102E` | Trail: `#B4531C`, Velo: `#0C6BD6`, Flow: `#2F7D5B` |
 | Order summary box | Box background | `#FFFFFF` |  |
 |  | Box border | `#D6D6D6` |  |
-| Checkout steps | Icon background | `#C8102E` |  |
+| Checkout steps | Icon background | `#C8102E` | Trail: `#B4531C`, Velo: `#0C6BD6`, Flow: `#2F7D5B` |
 |  | Icon border | `#D6D6D6` |  |
 |  | Icon text color | `#FFFFFF` |  |
-| Headings | Heading 1 font family | `Google_Archivo_800` |  |
+| Headings | Heading 1 font family | Archivo (theme heading font) |  |
 |  | Heading 1 text color | `#111111` |  |
-|  | Heading 2 font family | `Google_Archivo_800` |  |
+|  | Heading 2 font family | Archivo (theme heading font) |  |
 |  | Heading 2 text color | `#1A1A1A` |  |
 | Body | Page background | `#FFFFFF` |  |
-|  | Focus color | `#C8102E` |  |
-| Body text and links | Body text font family | `Google_Inter_500` |  |
+|  | Focus color | `#C8102E` | Trail: `#B4531C`, Velo: `#0C6BD6`, Flow: `#2F7D5B` |
+| Body text and links | Body text font family | Inter (theme body font) |  |
 |  | Body text color | `#444444` |  |
-|  | Secondary text font family | `Google_Inter_500` |  |
+|  | Secondary text font family | Inter (theme body font) |  |
 |  | Secondary text color | `#5E5E5E` |  |
-|  | Link font family | `Google_Inter_500` |  |
-|  | Link color | `#C8102E` |  |
-|  | Link hover color | `#A00D25` |  |
-| Primary action button | Button text font family | `Google_Inter_500` |  |
+|  | Link font family | Inter (theme body font) |  |
+|  | Link color | `#C8102E` | Trail: `#B4531C`, Velo: `#0C6BD6`, Flow: `#2F7D5B` |
+|  | Link hover color | `#A00D25` | Trail: `#9A4718`, Velo: `#0A5DB9`, Flow: `#27674B` |
+| Primary action button | Button text font family | Inter (theme body font) |  |
 |  | Button text color | `#FFFFFF` |  |
 |  | Button text hover color | `#FFFFFF` |  |
 |  | Button text active color | `#FFFFFF` |  |
 |  | Button text disabled color | `#FFFFFF` |  |
-|  | Button background | `#C8102E` |  |
-|  | Button background hover | `#DA1E37` |  |
-|  | Button background active | `#A00D25` |  |
+|  | Button background | `#C8102E` | Trail: `#B4531C`, Velo: `#0C6BD6`, Flow: `#2F7D5B` |
+|  | Button background hover | `#DA1E37` | Trail: `#9A4718`, Velo: `#0A5DB9`, Flow: `#27674B` |
+|  | Button background active | `#A00D25` | Trail: `#7F3B14`, Velo: `#094E9C`, Flow: `#1E513B` |
 |  | Button background disabled | `#C0C0C0` |  |
-|  | Button border | `#C8102E` |  |
+|  | Button border | `#C8102E` | Trail: `#B4531C`, Velo: `#0C6BD6`, Flow: `#2F7D5B` |
 |  | Button border hover | `transparent` |  |
 |  | Button border active | `transparent` |  |
 |  | Button border disabled | `transparent` |  |
-| Secondary action button | Button text font family | `Google_Inter_500` |  |
+| Secondary action button | Button text font family | Inter (theme body font) |  |
 |  | Button text color | `#111111` |  |
 |  | Button text hover color | `#111111` |  |
 |  | Button text active color | `#111111` |  |
@@ -285,10 +237,10 @@ Colour values are hex codes; in Theme Styles each one opens a colour picker.
 |  | Field error text color | `#A00D25` |  |
 |  | Field background | `#FFFFFF` |  |
 |  | Field inner shadow | `transparent` |  |
-|  | Field border | `#C0C0C0` |  |
-|  | Checkbox button background | `#C8102E` |  |
+|  | Field border | `#8A8A8A` |  |
+|  | Checkbox button background | `#C8102E` | Trail: `#B4531C`, Velo: `#0C6BD6`, Flow: `#2F7D5B` |
 | Form checklist | Background color | `#FFFFFF` |  |
-|  | Form background | `#FDE8E9` |  |
+|  | Form background | `#FDE8E9` | Trail: `#F8EEE8`, Velo: `#E7F0FB`, Flow: `#EAF2EF` |
 |  | Form header text color | `#111111` |  |
 |  | Form border color | `#C0C0C0` |  |
 | Loading toaster | Toaster background | `#141414` |  |
@@ -298,11 +250,11 @@ Colour values are hex codes; in Theme Styles each one opens a colour picker.
 
 | Section | Setting | Default | Other variations |
 |---|---|---|---|
-| Product Details Page | PayPal button color | Gold |  |
+| Product page | PayPal button color | Gold |  |
 |  | PayPal Pay Later button color | Gold |  |
 |  | Venmo button color | Blue |  |
 |  | Button content | PayPal Checkout |  |
-| Cart page & Added to Cart modal window | PayPal button color | Gold |  |
+| Cart page and Added to cart window | PayPal button color | Gold |  |
 |  | PayPal Pay Later button color | Gold |  |
 |  | Venmo button color | Blue |  |
 |  | Button content | PayPal Checkout |  |
@@ -310,66 +262,67 @@ Colour values are hex codes; in Theme Styles each one opens a colour picker.
 |  | PayPal Pay Later button color | Gold |  |
 |  | Venmo button color | Blue |  |
 |  | Button content | PayPal Checkout |  |
-| Checkout Payment Step (Complete order button) | PayPal button color | Black |  |
+| Checkout payment step (Complete order button) | PayPal button color | Black |  |
 |  | PayPal Pay Later button color | Gold |  |
 |  | Venmo button color | Blue |  |
 |  | Button content | PayPal Checkout |  |
 |  | Button size | Large |  |
-| Buttons Container Size | Button Container | Medium |  |
+| Button container size | Button container | Medium |  |
 | Quick payment buttons on product page | Number of buttons always visible | 1 |  |
-|  | Sort Order | `[]` |  |
-| PayPal Button | Button color | Gold |  |
+|  | Sort order | `[]` |  |
+| PayPal button | Button color | Gold |  |
 |  | Button shape | Rectangle |  |
 |  | Button content | PayPal Checkout |  |
-| PayPal Button on checkout page | Button color | Black |  |
+| PayPal button on the checkout page | Button color | Black |  |
 |  | Button shape | Rectangle |  |
 |  | Button size | Large |  |
 |  | Button content | Pay with PayPal |  |
-| Google Pay Button | Button color | Black (white text) |  |
-| Apple Pay Button | Button color | Black (white text) |  |
-| After Pay Button | Button color | Black on Mint |  |
-| Amazon Button | Button color | Gold |  |
-| Masterpass Button | Button color | Black (white text) |  |
+| Google Pay button | Button color | Black (white text) |  |
+| Apple Pay button | Button color | Black (white text) |  |
+| Afterpay button | Button color | Black on Mint |  |
+| Amazon Pay button | Button color | Gold |  |
+| Masterpass button | Button color | Black (white text) |  |
 | Bolt button | Button shape | Rectangle |  |
 
 ## Theme colors
 
 | Section | Setting | Default | Other variations |
 |---|---|---|---|
-| Theme Mode | Default color mode | Theme Mode Dark |  |
-| Primary Colors | Color Primary Hover | `#DA1E37` | Trail: `#9A4718`, Velo: `#0A5DB9`, Flow: `#27674B` |
-|  | Primary as text on dark | `#F0425E` | Trail: `#CC5F22`, Velo: `#177DF3`, Flow: `#338D67` |
-|  | Primary as text on dark, hover | `#F3687F` | Trail: `#DE7439`, Velo: `#3E93F5`, Flow: `#3EAB7D` |
-| Accent Colors | Color Accent Cyan | `#00E5FF` |  |
-|  | Color Accent Green | `#00C853` |  |
-|  | Color Accent Amber | `#FFAB00` |  |
-| Dark Mode Colors | Color Page Background | `#080808` |  |
-|  | Color Surface Elevated1 | `#0E0E0E` |  |
-|  | Color Surface Elevated2 | `#141414` |  |
-|  | Color Surface Elevated3 | `#1A1A1A` |  |
-|  | Color Border Default | `#2A2A2A` |  |
-|  | Color Border Strong | `#363636` |  |
-|  | Color Text Primary | `#EDEDEE` |  |
-|  | Color Text Body | `#B0B0B0` |  |
-|  | Color Text Muted | `#9E9E9E` |  |
+| Color mode | Default color mode | Dark |  |
+| Brand color | Brand color (top bar, buttons, badges, highlights) | `#C8102E` | Trail: `#B4531C`, Velo: `#0C6BD6`, Flow: `#2F7D5B` |
+|  | Brand color on hover | `#DA1E37` | Trail: `#9A4718`, Velo: `#0A5DB9`, Flow: `#27674B` |
+|  | Brand color for text (dark mode) | `#F14D67` | Trail: `#DB6726`, Velo: `#4999F6`, Flow: `#3EAC7E` |
+|  | Brand color for text on hover (dark mode) | `#F3687F` | Trail: `#DE7439`, Velo: `#56A1F6`, Flow: `#41B484` |
+|  | Brand color for text (light mode) | `#C8102E` | Trail: `#A64C1A`, Velo: `#0A5DBA`, Flow: `#26664B` |
+| Accent colors | Focus outline and field highlight (dark mode) | `#00E5FF` |  |
+|  | In stock and success (dark mode) | `#00C853` |  |
+|  | Pre-order and warning (dark mode) | `#FFAB00` |  |
+| Dark mode palette | Page background | `#080808` | Velo: `#030913`, Flow: `#12100E` |
+|  | Section and footer background | `#0E0E0E` | Velo: `#0A121F`, Flow: `#1A1714` |
+|  | Card and menu background | `#141414` | Velo: `#0F1929`, Flow: `#211D19` |
+|  | Field and hover background | `#1A1A1A` | Velo: `#162234`, Flow: `#2A2520` |
+|  | Borders | `#2A2A2A` | Velo: `#233447`, Flow: `#3A342C` |
+|  | Strong borders | `#363636` | Velo: `#324660`, Flow: `#4A4238` |
+|  | Headings and product names | `#EDEDEE` | Velo: `#E6EEF8`, Flow: `#F2ECE4` |
+|  | Body text | `#B0B0B0` | Velo: `#A8B5C8`, Flow: `#BDB0A0` |
+|  | Muted text (dates, captions) | `#9E9E9E` | Velo: `#8898AC`, Flow: `#A49889` |
 
 ## Contact page
 
 | Section | Setting | Default | Other variations |
 |---|---|---|---|
-| Contact details | Support email (leave empty to hide the card) | `support@nexus-sports.example` |  |
-|  | Support phone (leave empty to hide the card) | `+1 (555) 010-2026` |  |
-|  | Opening hours shown under the phone | `Mon-Fri, 9am-6pm` |  |
+| Contact details | Support email (leave empty to hide the card) | *(empty)* |  |
+|  | Support phone (leave empty to hide the card) | *(empty)* |  |
+|  | Opening hours shown under the phone | *(empty)* |  |
 
 ## Blog page
 
 | Section | Setting | Default | Other variations |
 |---|---|---|---|
-| Blog Settings | Blog Posts Per Page | 9 (Default) |  |
+| Blog | Posts per page | 9 (Default) |  |
 
 ## Advanced
 
 | Section | Setting | Default | Other variations |
 |---|---|---|---|
-| Layout | Container Max Width | 1640px (Default) |  |
-| Breadcrumbs | Show Breadcrumbs | On |  |
+| Layout | Maximum page width | 1640px (Default) |  |
