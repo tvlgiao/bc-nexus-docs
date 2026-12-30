@@ -605,17 +605,6 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#free-shipping-progress-bar" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Free-shipping progress bar
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#product-sections" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -631,6 +620,17 @@
     <span class="md-ellipsis">
       
         Other blocks
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#free-shipping-progress-bar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Free-shipping progress bar
       
     </span>
   </a>
@@ -933,17 +933,6 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#free-shipping-progress-bar" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Free-shipping progress bar
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#product-sections" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -959,6 +948,17 @@
     <span class="md-ellipsis">
       
         Other blocks
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#free-shipping-progress-bar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Free-shipping progress bar
       
     </span>
   </a>
@@ -1009,17 +1009,19 @@
 and off, and Page Builder holds their content. A block you switch off leaves no
 gap.</p>
 <h2 id="hero">Hero<a class="headerlink" href="#hero" title="Permanent link">&para;</a></h2>
-<p>The hero reads the <strong>first slide of your carousel</strong> (<strong>Storefront › Home page
-carousel</strong>). Set the slide's image, heading, text, button label and link there.
-Only the first slide is shown; drag a slide to the first position to use it.</p>
+<p>The hero shows <strong>every slide of your carousel</strong> (<strong>Storefront › Home page
+carousel</strong>). Set each slide's image, heading, text, button label and link there,
+and drag the slides into the order you want. With two or more slides the hero
+changes slide on its own and shows a slide counter, previous and next buttons
+and a pause button. With one slide it stays still.</p>
 <ul>
 <li><strong>Image:</strong> at least 1920 × 1080, landscape, subject right of centre. The theme
   darkens the left side so the heading stays readable. On very wide screens the
   whole image is shown and its left edge fades into the background.</li>
-<li><strong>Accent word:</strong> wrap a word in asterisks, for example <code>Fuel *your* game</code>. It
-  shows in your accent colour.</li>
+<li><strong>Highlighted word:</strong> wrap a word in asterisks, for example <code>Fuel *your* game</code>.
+  It shows in your brand colour.</li>
 </ul>
-<p>Settings in Theme Styles › Homepage › <em>Hero section</em>:</p>
+<p>Settings in Theme Styles › Homepage › <em>Hero</em>:</p>
 <table>
 <thead>
 <tr>
@@ -1029,24 +1031,32 @@ Only the first slide is shown; drag a slide to the first position to use it.</p>
 </thead>
 <tbody>
 <tr>
-<td>Show Hero</td>
+<td>Show hero</td>
 <td>Shows or hides the hero</td>
 </tr>
 <tr>
-<td>Small line above the hero heading</td>
-<td>For example <em>Season 2026 Collection</em>. Empty hides it</td>
-</tr>
-<tr>
-<td>Second hero button label / link</td>
-<td>An outlined button next to the slide's button</td>
+<td>Show carousel slides in the hero</td>
+<td>Off ignores the carousel and uses the fallback heading, description and button below</td>
 </tr>
 <tr>
 <td>Hero side panel</td>
-<td>What sits beside the hero: Stats, Quote, Gallery or Product (see below)</td>
+<td>What sits beside the hero: Stats, Quote, Gallery or First featured product (see below)</td>
+</tr>
+<tr>
+<td>Small line above the hero heading</td>
+<td>For example <em>New season</em>. Empty hides it</td>
+</tr>
+<tr>
+<td>Second hero button label / link</td>
+<td>An outlined button next to each slide's button. Empty hides it</td>
 </tr>
 <tr>
 <td>Hero heading / description / button (used when the carousel is empty)</td>
 <td>A working hero before you add any slide</td>
+</tr>
+<tr>
+<td>Hero heading color / Hero description color</td>
+<td>Text colours over the hero image</td>
 </tr>
 </tbody>
 </table>
@@ -1078,7 +1088,7 @@ region. Edit or delete it in Page Builder.</p>
 <td>Page Builder region <code>home_hero_gallery</code></td>
 </tr>
 <tr>
-<td>Product</td>
+<td>First featured product</td>
 <td>Your first featured product</td>
 <td>Nothing to set up</td>
 </tr>
@@ -1086,18 +1096,26 @@ region. Edit or delete it in Page Builder.</p>
 </table>
 <p>An empty region hides the panel, and the hero copy then takes the full width.</p>
 <h2 id="flash-sale-strip">Flash sale strip<a class="headerlink" href="#flash-sale-strip" title="Permanent link">&para;</a></h2>
-<p>A red strip with a countdown and a button.</p>
+<p>A strip in your brand colour with a countdown and a button. It needs both of
+these, in Theme Styles › Homepage › <em>Homepage sections</em>:</p>
 <ul>
-<li><strong>Flash sale deadline</strong> takes a date and time such as <code>2026-12-31T23:59:59</code>.
-  Empty hides the strip; after the deadline the strip hides itself.</li>
-<li>The label, heading and button are a widget in the <code>home_flash_sale</code> region.</li>
+<li><strong>Show flash sale</strong> switched on. It is on for Track and Velo and off for Trail
+  and Flow.</li>
+<li><strong>Flash sale deadline</strong>: a date and time such as <code>2027-06-30T23:59:59</code>. The
+  theme ships with it empty, so no variation shows the strip until you set one.</li>
 </ul>
-<h2 id="free-shipping-progress-bar">Free-shipping progress bar<a class="headerlink" href="#free-shipping-progress-bar" title="Permanent link">&para;</a></h2>
-<p><strong>Free shipping threshold</strong> is the cart total at which shipping becomes free,
-as a plain number such as <code>150</code>. The cart page and the cart drawer show a bar
-counting down to it. Empty hides the bar. Keep it in line with your real
-shipping rules in <strong>Settings › Shipping</strong>.</p>
+<p><strong>Restart the countdown every (days)</strong> decides what happens after the deadline:</p>
+<ul>
+<li><strong>Off</strong> (the default): the countdown disappears once the deadline has passed.
+  The strip itself goes away when the <code>home_flash_sale</code> region is empty too;
+  otherwise switch off <em>Show flash sale</em> when the sale ends.</li>
+<li><strong>1 to 30 days:</strong> the countdown starts again after the deadline and always
+  counts down to the end of the current cycle, for a sale that runs every week,
+  for example. Set the deadline to the end of the first cycle.</li>
+</ul>
+<p>The label, heading and button are a widget in the <code>home_flash_sale</code> region.</p>
 <h2 id="product-sections">Product sections<a class="headerlink" href="#product-sections" title="Permanent link">&para;</a></h2>
+<p>Settings in Theme Styles › Homepage › <em>Homepage sections</em>:</p>
 <table>
 <thead>
 <tr>
@@ -1107,15 +1125,15 @@ shipping rules in <strong>Settings › Shipping</strong>.</p>
 </thead>
 <tbody>
 <tr>
-<td>Show Featured Products</td>
+<td>Show featured products</td>
 <td>Products you marked <em>Featured</em> in the catalog</td>
 </tr>
 <tr>
 <td>Featured products: small line / heading / View all link</td>
-<td>The text above that section</td>
+<td>The text above that section. An empty heading shows <em>Featured Products</em>; an empty link hides <em>View all</em></td>
 </tr>
 <tr>
-<td>Show New Arrivals</td>
+<td>Show new arrivals</td>
 <td>Your newest products</td>
 </tr>
 <tr>
@@ -1124,8 +1142,13 @@ shipping rules in <strong>Settings › Shipping</strong>.</p>
 </tr>
 </tbody>
 </table>
-<p>The number of products in each section is set in <strong>Products › Number of
-products displayed</strong>.</p>
+<p>A third row, <strong>Best Sellers</strong>, follows the new arrivals. It lists your
+best-selling products from your store's orders, so a new store shows none until
+orders come in. It has no switch or heading setting.</p>
+<p>The number of products in each of the three sections is set in Theme Styles ›
+Homepage › <em>Products</em>: <strong>Number of featured products</strong>, <strong>Number of most popular
+products</strong> (the Best Sellers row) and <strong>Number of new products</strong>, each from 1 to
+12. <em>Disable</em> hides that section.</p>
 <h2 id="other-blocks">Other blocks<a class="headerlink" href="#other-blocks" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
@@ -1138,7 +1161,7 @@ products displayed</strong>.</p>
 <tbody>
 <tr>
 <td>Trust bar (shipping, returns, secure checkout)</td>
-<td>Show Trust Bar</td>
+<td>Show trust bar</td>
 <td>Widget in <code>home_trust_bar</code></td>
 </tr>
 <tr>
@@ -1148,7 +1171,7 @@ products displayed</strong>.</p>
 </tr>
 <tr>
 <td>Brand strip</td>
-<td>Show Brands</td>
+<td>Show brands</td>
 <td>Widget in <code>home_brand_strip</code></td>
 </tr>
 <tr>
@@ -1159,27 +1182,40 @@ products displayed</strong>.</p>
 <tr>
 <td>Shop the look</td>
 <td>—</td>
-<td>Photo grid widget in <code>home_social_grid</code>; the follow button links to your first social network</td>
+<td>Photo grid widget in <code>home_social_grid</code>; the follow button links to your Instagram profile, or to your first social network if you have no Instagram link</td>
 </tr>
 <tr>
 <td>Newsletter</td>
-<td>Show Newsletter</td>
-<td>BigCommerce newsletter sign-up</td>
+<td>Show newsletter</td>
+<td>BigCommerce newsletter sign-up. It also needs the newsletter turned on in your store settings</td>
 </tr>
 </tbody>
 </table>
+<h2 id="free-shipping-progress-bar">Free-shipping progress bar<a class="headerlink" href="#free-shipping-progress-bar" title="Permanent link">&para;</a></h2>
+<p>The bar is on the <strong>cart page</strong>. Set <strong>Free shipping threshold</strong> in Theme Styles
+› Products › <em>Cart</em>: the cart total at which shipping becomes free, as a plain
+number in your default currency. The bar counts down to it. Empty, the default,
+hides the bar, and it also hides for shoppers who pick another currency. Keep the
+number in line with your real shipping rules in <strong>Settings › Shipping</strong>.</p>
+<p>The cart drawer has no progress bar. To show a shipping message there, place a
+widget in the <code>cart_drawer_shipping--global</code> region.</p>
 <h2 id="top-bar">Top bar<a class="headerlink" href="#top-bar" title="Permanent link">&para;</a></h2>
 <p>The strip above the header, set in Theme Styles › <strong>Header and footer</strong> ›
-<em>Top bar</em>: a message, an optional link text and the link URL.</p>
-<p>Avoid a fixed amount in the message ("over $150") unless it matches your real
-free-shipping rule and currency. The right side of the top bar holds the
-currency picker (shown when the store has two or more currencies) and the
-dark/light switch.</p>
+<em>Top bar</em>: a message, an optional link text and the link URL. The message and
+the link URL are empty by default; the message shows once you type one, and the
+link once it has a URL.</p>
+<p>Avoid a fixed amount in the message (for example "Free shipping over 150")
+unless it matches your real free-shipping rule and currency. The right side of
+the top bar holds the currency picker (shown when the store has two or more
+currencies) and the dark/light switch.</p>
 <h2 id="menu">Menu<a class="headerlink" href="#menu" title="Permanent link">&para;</a></h2>
 <p>The header menu is your category tree. Top-level categories are the menu items.
 Hovering one opens a mega menu: each second-level category is a column title and
 its third-level categories are the links below. The <code>header_mega_feature--global</code>
 region adds a promo tile to the mega menu.</p>
+<p>From the keyboard, Tab moves between the top-level items. Enter, Space or the
+Down arrow opens an item's mega menu, Enter on an open item goes to its category
+page, and Esc closes the menu.</p>
 
 
 

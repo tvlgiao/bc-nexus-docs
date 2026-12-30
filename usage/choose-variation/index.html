@@ -388,6 +388,24 @@
         
       
       
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Choose a variation
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
       <a href="./" class="md-nav__link md-nav__link--active">
         
   
@@ -404,6 +422,36 @@
   
 
       </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#change-the-brand-colour" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Change the brand colour
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
       
     </li>
   
@@ -756,6 +804,25 @@
     
   
   
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#change-the-brand-colour" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Change the brand colour
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
 </nav>
                   </div>
                 </div>
@@ -779,7 +846,7 @@ choices. You pick one when you apply the theme, and you can switch at any time i
 <thead>
 <tr>
 <th>Variation</th>
-<th>Accent</th>
+<th>Brand colour</th>
 <th>Beside the hero</th>
 <th>Off by default</th>
 <th>Made for</th>
@@ -827,16 +894,60 @@ choices. You pick one when you apply the theme, and you can switch at any time i
 <img alt="Nexus Velo" class="shot" src="../../img/variation-velo.jpg" width="240" />
 <img alt="Nexus Flow" class="shot" src="../../img/variation-flow.jpg" width="240" /></p>
 </div>
-<p>Everything in the table can be changed after you apply: the accent colour in
-<strong>Theme colors</strong>, the hero panel in <strong>Homepage › Hero side panel</strong>, and each
-homepage block in <strong>Homepage</strong>.</p>
+<p>Everything in the table can be changed after you apply: the hero panel in
+<strong>Homepage › Hero side panel</strong>, each homepage block in <strong>Homepage</strong>, and the
+brand colour as described below.</p>
+<h2 id="change-the-brand-colour">Change the brand colour<a class="headerlink" href="#change-the-brand-colour" title="Permanent link">&para;</a></h2>
+<p>The brand colour is <strong>Theme colors › Brand color › Brand color (top bar,
+buttons, badges, highlights)</strong>. The settings next to it hold its hover shade and
+the shades used for text in dark and light mode.</p>
+<p>A few places have their own colour setting, which each variation presets to
+the brand colour or a tint of it. Change them too so the whole store moves to
+your colour:</p>
+<table>
+<thead>
+<tr>
+<th>Group</th>
+<th>Settings</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Buttons and icons › Primary action button</td>
+<td>Button background, background hover and background active</td>
+</tr>
+<tr>
+<td>Products › Product badges</td>
+<td>Sale badge background</td>
+</tr>
+<tr>
+<td>Products › Product card</td>
+<td>Product name on hover (dark mode)</td>
+</tr>
+<tr>
+<td>Products › Featured promotions</td>
+<td>Featured promotion background color</td>
+</tr>
+<tr>
+<td>Header and footer › Header</td>
+<td>Cart item count background</td>
+</tr>
+<tr>
+<td>Checkout page</td>
+<td>Discount banner background and icon, checkout step icon, focus colour, link colours, primary button background and border, checkbox background, form checklist background</td>
+</tr>
+</tbody>
+</table>
+<p>The <a href="../../settings-reference/">Settings reference</a> lists every setting with
+each variation's value.</p>
 <div class="admonition note">
 <p class="admonition-title">Story blocks on the demo stores</p>
 <p>The Trail, Velo and Flow demos add story blocks between the product rows
 (guide chapters, a frame comparison table, a class list and so on). These are
 Page Builder widgets placed in the homepage regions, not part of the theme
 files, so they do not appear when you apply a variation. Build your own in
-<strong>Storefront › My Themes › Customize</strong> with the regions listed in
+Page Builder (<strong>Storefront › Themes</strong>, then <strong>Customize</strong>) with the regions
+listed in
 <a href="../page-builder/">Page Builder regions</a>.</p>
 </div>
 <div class="admonition tip">

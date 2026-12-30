@@ -648,6 +648,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#cornerstone-regions-not-shown" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cornerstone regions not shown
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -909,6 +920,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#cornerstone-regions-not-shown" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cornerstone regions not shown
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -927,10 +949,12 @@
 
 
 <h1 id="page-builder-regions">Page Builder regions<a class="headerlink" href="#page-builder-regions" title="Permanent link">&para;</a></h1>
-<p>Nexus Sports gives you <strong>40 regions</strong>: places on the storefront where you can drop
-Page Builder widgets (text, images, banners, buttons, HTML) without editing code.</p>
+<p>Nexus Sports gives you <strong>48 regions</strong>, 12 of them global: places on the
+storefront where you can drop Page Builder widgets (text, images, banners,
+buttons, HTML) without editing code.</p>
 <ol>
-<li>Go to <strong>Storefront › Themes › Edit in Page Builder</strong>.</li>
+<li>Go to <strong>Storefront › Themes</strong> and click <strong>Customize</strong> on your current theme.
+   Page Builder opens.</li>
 <li>Pick the page from the <strong>Page</strong> menu at the top left.</li>
 <li>Drag a widget from the left panel onto a dashed <em>Drag and drop widgets here</em> box.</li>
 <li><strong>Publish</strong>.</li>
@@ -939,8 +963,8 @@ Page Builder widgets (text, images, banners, buttons, HTML) without editing code
 empty.</p>
 <div class="admonition info">
 <p class="admonition-title">Global regions</p>
-<p>Regions whose name ends in <code>--global</code> sit in the header, footer or cart
-drawer. A widget placed in one shows <strong>on every page at once</strong>: build your
+<p>Regions whose name ends in <code>--global</code> sit in the header, menus, footer or
+cart drawer. A widget placed in one shows <strong>on every page at once</strong>: build your
 footer once, not once per page type.</p>
 </div>
 <h2 id="every-page-global">Every page (global)<a class="headerlink" href="#every-page-global" title="Permanent link">&para;</a></h2>
@@ -953,6 +977,14 @@ footer once, not once per page type.</p>
 </thead>
 <tbody>
 <tr>
+<td><code>header_navigation_bottom--global</code></td>
+<td>Full-width strip right under the header</td>
+</tr>
+<tr>
+<td><code>header_bottom--global</code></td>
+<td>A second full-width strip under that one</td>
+</tr>
+<tr>
 <td><code>header_mega_feature--global</code></td>
 <td>Promo tile inside the mega menu</td>
 </tr>
@@ -961,8 +993,12 @@ footer once, not once per page type.</p>
 <td>"Popular searches" tags in the search panel</td>
 </tr>
 <tr>
+<td><code>mobile_nav_featured--global</code></td>
+<td>Block at the bottom of the mobile menu, for example a few best sellers</td>
+</tr>
+<tr>
 <td><code>cart_drawer_shipping--global</code></td>
-<td>Shipping note inside the cart drawer</td>
+<td>Shipping note inside the cart drawer, for example your free-shipping offer</td>
 </tr>
 <tr>
 <td><code>footer_brand--global</code></td>
@@ -984,6 +1020,10 @@ footer once, not once per page type.</p>
 <td><code>footer_bottom--global</code></td>
 <td>Strip at the very bottom</td>
 </tr>
+<tr>
+<td><code>ssl_site_seal--global</code></td>
+<td>Security or trust seal under the footer's bottom strip</td>
+</tr>
 </tbody>
 </table>
 <h2 id="homepage">Homepage<a class="headerlink" href="#homepage" title="Permanent link">&para;</a></h2>
@@ -995,6 +1035,10 @@ footer once, not once per page type.</p>
 </tr>
 </thead>
 <tbody>
+<tr>
+<td><code>home_below_carousel</code></td>
+<td>Directly under the hero. Widgets you placed here under Cornerstone keep showing</td>
+</tr>
 <tr>
 <td><code>home_hero_links</code></td>
 <td>Sport links under the hero buttons</td>
@@ -1037,7 +1081,7 @@ footer once, not once per page type.</p>
 </tr>
 <tr>
 <td><code>home_below_top_products</code></td>
-<td>After the top products</td>
+<td>After the Best Sellers row</td>
 </tr>
 <tr>
 <td><code>home_brand_strip</code></td>
@@ -1091,6 +1135,10 @@ footer once, not once per page type.</p>
 <td>Bottom of the all-brands page</td>
 </tr>
 <tr>
+<td><code>search_above_content</code></td>
+<td>Above the search results</td>
+</tr>
+<tr>
 <td><code>search_below_content</code></td>
 <td>Under the search results</td>
 </tr>
@@ -1110,6 +1158,10 @@ footer once, not once per page type.</p>
 <td>Under the price</td>
 </tr>
 <tr>
+<td><code>product_above_quantity</code></td>
+<td>Under the options, right above the quantity and buy button</td>
+</tr>
+<tr>
 <td><code>product_trust_badges</code></td>
 <td>Promises under the buy button</td>
 </tr>
@@ -1120,6 +1172,10 @@ footer once, not once per page type.</p>
 <tr>
 <td><code>product_below_content</code></td>
 <td>Under the description tabs</td>
+</tr>
+<tr>
+<td><code>product_above_related</code></td>
+<td>Above the related products</td>
 </tr>
 </tbody>
 </table>
@@ -1158,6 +1214,11 @@ footer once, not once per page type.</p>
 </tr>
 </tbody>
 </table>
+<h2 id="cornerstone-regions-not-shown">Cornerstone regions not shown<a class="headerlink" href="#cornerstone-regions-not-shown" title="Permanent link">&para;</a></h2>
+<p>The theme files still hold two region names from Cornerstone that Nexus pages
+never display, so Page Builder does not offer them: <code>header_bottom</code> (in
+Cornerstone's header, which Nexus replaces; use <code>header_bottom--global</code>) and
+<code>product_item_below_price</code> (Cornerstone's product card, which Nexus replaces).</p>
 
 
 
