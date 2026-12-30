@@ -2,8 +2,8 @@
 
 Every theme setting lives in **Theme Styles**, inside Page Builder.
 
-1. Go to **Storefront › Themes** and click **Edit in Page Builder** on the
-   current theme.
+1. Go to **Storefront › Themes** and click **Customize** on your current theme.
+   Page Builder opens.
 2. Click the **palette icon** in the left bar. Theme Styles opens.
 3. Pick a group, change values, and watch the preview update.
 4. Click **Save** to keep a draft, or **Publish** to make it live.

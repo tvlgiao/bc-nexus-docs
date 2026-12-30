@@ -5,7 +5,8 @@ subscription.
 
 ## Add the theme to your store
 
-1. In your control panel, go to **Storefront › Themes › Themes marketplace**.
+1. In your control panel, go to **Storefront › Themes** and open the **Theme
+   Marketplace**.
 2. Find **Nexus Sports** and click **Add to store**. The theme appears in your
    **Theme library**.
 3. Click **Apply theme**, pick a variation, and confirm.
