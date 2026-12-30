@@ -18,6 +18,6 @@ First release.
 
 ## Updating
 
-Theme updates arrive in **Storefront › Themes**. Updating replaces the theme
-files; your Theme Styles values, Page Builder content and catalog stay as they
-are.
+Theme updates are delivered through the BigCommerce **Theme Marketplace**, and
+you apply them from **Storefront › Themes**. Updating replaces the theme files;
+your Theme Styles values, Page Builder content and catalog stay as they are.
