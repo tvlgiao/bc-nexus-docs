@@ -2,7 +2,7 @@
 
 - **Contact form:** <https://papathemes.com/contact-us/>
 - **Email:** contact@papathemes.com
-- **Hours:** Monday to Friday (Mon–Fri)
+- **Hours:** Mon–Fri
 - **Response time:** within 1 business day
 
 ## What support covers
