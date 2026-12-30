@@ -12,19 +12,22 @@ Every theme setting lives in **Theme Styles**, inside Page Builder.
 
 ## The groups
 
+The **Styles** section at the top of Theme Styles switches variation. Below it
+come the theme's groups:
+
 | Group | What it holds |
 |---|---|
-| **Styles** | Switch variation |
-| **Global** | Background, text, heading and form colours, page and image options |
-| **Header and footer** | Top bar message and link, logo, navigation, social icons, footer |
-| **Homepage** | Hero, flash sale, free-shipping bar, section headings, block switches |
-| **Products** | Grid columns, brand on cards, sale badges, product page options |
-| **Buttons and icons** | Primary, secondary and tertiary button colours |
-| **Checkout page** | Colours and fonts of the BigCommerce checkout |
-| **Theme colors** | Default colour mode, primary and accent colours, dark-mode palette |
+| **Global** | Pop-up and line colours, body text, links and heading font, loading indicators, image loading, breadcrumbs and page headings, blog image size, price ranges, form field colours |
+| **Header and footer** | Top bar message and link, header and menu colours, cart count colour, logo, footer and social icon colours, footer credits, payment icons |
+| **Homepage** | Hero, flash sale, section headings and block switches, number of products per section |
+| **Products** | Grid columns, card options (brand, compare, quick view), badges, price labels, featured promotions, product page options, filters, products per page, free-shipping threshold, image sizes |
+| **Buttons and icons** | Primary and secondary button colours, carousel arrows, rating stars |
+| **Checkout page** | Colours, fonts and logo of the BigCommerce checkout |
+| **Payment buttons** | Colour, shape and content of the PayPal, Venmo, Google Pay, Apple Pay, Afterpay, Amazon Pay, Masterpass and Bolt buttons |
+| **Theme colors** | Default colour mode, brand colour, accent colours, dark mode palette |
 | **Contact page** | Support email, phone and opening hours |
 | **Blog page** | Posts per page |
-| **Advanced** | Content width, breadcrumbs |
+| **Advanced** | Maximum page width |
 
 The full list, with the default value of each setting, is in the
 [Settings reference](../settings-reference.md).
