@@ -178,14 +178,14 @@ Colour values are hex codes; in Theme Styles each one opens a colour picker.
 | Section | Setting | Default | Other variations |
 |---|---|---|---|
 | Header | Use background image | Off |  |
-|  | 1000 x 400px recommended | *(empty)* |  |
+|  | Header background image (1000 x 400px recommended) | *(empty)* |  |
 |  | Header image size | Optimized for theme |  |
 |  | Background color | `#F5F5F5` |  |
 |  | Header text color | `#111111` |  |
 |  | Header border | `#D6D6D6` |  |
 | Logo | Logo type | Text |  |
-|  | 250 x 100px recommended | *(empty)* |  |
-|  | optimizedCheckout-logo-size | Optimized for theme |  |
+|  | Logo image (250 x 100px recommended) | *(empty)* |  |
+|  | Logo size | Optimized for theme |  |
 |  | Logo position | Left |  |
 | Discount banner | Banner background | `#FDE8E9` | Trail: `#F8EEE8`, Velo: `#E7F0FB`, Flow: `#EAF2EF` |
 |  | Banner text color | `#111111` |  |

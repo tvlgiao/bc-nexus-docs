@@ -49,6 +49,14 @@ dong = ['# Settings reference', '',
         'the **Nexus Track** variation ships with. Where another variation differs,',
         'its value is listed in the last column.', '',
         'Colour values are hex codes; in Theme Styles each one opens a colour picker.', '']
+# Cornerstone's checkout image controls have no real label in the editor (only a size hint or
+# nothing), so the reference names them by what they are.
+TEN_RO = {
+    'optimizedCheckout-backgroundImage': 'Header background image (1000 x 400px recommended)',
+    'optimizedCheckout-logo': 'Logo image (250 x 100px recommended)',
+    'optimizedCheckout-logo-size': 'Logo size',
+}
+
 for g in schema:
     dong += ['## ' + nhan(g['name']), '']
     bang = []
@@ -65,7 +73,7 @@ for g in schema:
             hien = '`%s`' % v if v else '*(empty)*'
         khac = ['%s: %s' % (n.split()[-1], chon(x, s[x['id']]) or gia_tri(s[x['id']]))
                 for n, s in bien_the.items() if x['id'] in s and s[x['id']] != v]
-        bang.append((tieu_de or '', nhan(x.get('label')) or x['id'], hien, ', '.join(khac)))
+        bang.append((tieu_de or '', TEN_RO.get(x['id']) or nhan(x.get('label')) or x['id'], hien, ', '.join(khac)))
     if not bang:
         continue
     dong += ['| Section | Setting | Default | Other variations |', '|---|---|---|---|']
