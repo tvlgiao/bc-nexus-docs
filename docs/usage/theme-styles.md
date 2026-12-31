@@ -8,7 +8,7 @@ Every theme setting lives in **Theme Styles**, inside Page Builder.
 3. Pick a group, change values, and watch the preview update.
 4. Click **Save** to keep a draft, or **Publish** to make it live.
 
-![Theme Styles with the Homepage group open](../img/theme-styles.jpg){ .shot }
+![Theme Styles with the Theme colors group open](../img/theme-styles.jpg){ .shot }
 
 ## The groups
 
