@@ -56,5 +56,6 @@ form suits an FAQ.
 
 Shoppers switch mode with the button in the top bar, and the choice is kept on
 their device. **Theme colors › Default color mode** sets what a first-time
-visitor sees. Every colour has a dark and a light value; after changing a colour,
-check both modes for readable text.
+visitor sees. The colour settings marked "(dark mode)" style dark mode; light mode
+uses the light palette built into the selected style, and only *Brand color for text
+(light mode)* changes it. After changing a colour, check both modes for readable text.

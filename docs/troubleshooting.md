@@ -10,7 +10,7 @@ fill in the fallback fields.
 **The panel beside the hero is missing.**
 Its Page Builder region (`home_hero_stats`, `home_hero_quote` or
 `home_hero_gallery`) is empty, which hides the panel. Add a widget, or set
-*Hero side panel* to *Product*.
+*Hero side panel* to *First featured product*.
 
 **The flash sale strip is missing, or shows no countdown.**
 Check Theme Styles › Homepage › *Homepage sections*: *Show flash sale* must be

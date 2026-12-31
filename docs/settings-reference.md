@@ -242,7 +242,7 @@ Colour values are hex codes; in Theme Styles each one opens a colour picker.
 | Form checklist | Background color | `#FFFFFF` |  |
 |  | Form background | `#FDE8E9` | Trail: `#F8EEE8`, Velo: `#E7F0FB`, Flow: `#EAF2EF` |
 |  | Form header text color | `#111111` |  |
-|  | Form border color | `#C0C0C0` |  |
+|  | Form border color | `#808080` |  |
 | Loading toaster | Toaster background | `#141414` |  |
 |  | Toaster text color | `#FFFFFF` |  |
 
@@ -289,18 +289,18 @@ Colour values are hex codes; in Theme Styles each one opens a colour picker.
 | Section | Setting | Default | Other variations |
 |---|---|---|---|
 | Color mode | Default color mode | Dark |  |
-| Brand color | Brand color (top bar, buttons, badges, highlights) | `#C8102E` | Trail: `#B4531C`, Velo: `#0C6BD6`, Flow: `#2F7D5B` |
+| Brand color | Brand color (top bar, flash sale, selected options, accents) | `#C8102E` | Trail: `#B4531C`, Velo: `#0C6BD6`, Flow: `#2F7D5B` |
 |  | Brand color on hover | `#DA1E37` | Trail: `#9A4718`, Velo: `#0A5DB9`, Flow: `#27674B` |
 |  | Brand color for text (dark mode) | `#F14D67` | Trail: `#DB6726`, Velo: `#4999F6`, Flow: `#3EAC7E` |
 |  | Brand color for text on hover (dark mode) | `#F3687F` | Trail: `#DE7439`, Velo: `#56A1F6`, Flow: `#41B484` |
 |  | Brand color for text (light mode) | `#C8102E` | Trail: `#A64C1A`, Velo: `#0A5DBA`, Flow: `#26664B` |
-| Accent colors | Focus outline and field highlight (dark mode) | `#00E5FF` |  |
+| Accent colors | Keyboard focus outline (dark mode) | `#00E5FF` |  |
 |  | In stock and success (dark mode) | `#00C853` |  |
 |  | Pre-order and warning (dark mode) | `#FFAB00` |  |
 | Dark mode palette | Page background | `#080808` | Velo: `#030913`, Flow: `#12100E` |
-|  | Section and footer background | `#0E0E0E` | Velo: `#0A121F`, Flow: `#1A1714` |
-|  | Card and menu background | `#141414` | Velo: `#0F1929`, Flow: `#211D19` |
-|  | Field and hover background | `#1A1A1A` | Velo: `#162234`, Flow: `#2A2520` |
+|  | Alternate section, drawer and modal background | `#0E0E0E` | Velo: `#0A121F`, Flow: `#1A1714` |
+|  | Card, panel and pop-up background | `#141414` | Velo: `#0F1929`, Flow: `#211D19` |
+|  | Chips, small buttons and divider lines | `#1A1A1A` | Velo: `#162234`, Flow: `#2A2520` |
 |  | Borders | `#2A2A2A` | Velo: `#233447`, Flow: `#3A342C` |
 |  | Strong borders | `#363636` | Velo: `#324660`, Flow: `#4A4238` |
 |  | Headings and product names | `#EDEDEE` | Velo: `#E6EEF8`, Flow: `#F2ECE4` |
